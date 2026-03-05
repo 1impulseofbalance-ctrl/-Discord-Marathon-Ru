@@ -1,4 +1,4 @@
-# -Discord-Marathon-Ru
+# Русскоязычный Дискорд Марфон Ру СНГ = Discord Marathon Ru -Discord-Marathon-Ru
  Русскоязычный Дискорд Марфон Ру СНГ = Discord Marathon Ru
  
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/0d186eb8-cac2-41cc-8977-95f3caa55aee" />
